@@ -4,6 +4,8 @@ An analytical pipeline and interactive visualization dashboard exploring the rel
 
 This project analyzes **211,218 filled transactions** across **32 unique trader wallets** and **246 digital assets** over a two-year period (May 2023 – May 2025) to identify profitable contrarian behavioral patterns and design algorithmic trading strategies.
 
+Link (deployed): https://flioy-2409-40d4-30db-a2d9-cc63-1e13-adea-f408.free.pinggy.net
+
 ---
 
 ## 🚀 Quick Start
