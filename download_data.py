@@ -1,0 +1,44 @@
+import requests
+import os
+
+def download_file_from_google_drive(file_id, destination):
+    print(f"Downloading file with ID {file_id} to {destination}...")
+    URL = "https://docs.google.com/uc?export=download"
+
+    session = requests.Session()
+    response = session.get(URL, params={'id': file_id}, stream=True)
+    token = get_confirm_token(response)
+
+    if token:
+        params = {'id': file_id, 'confirm': token}
+        response = session.get(URL, params=params, stream=True)
+
+    save_response_content(response, destination)
+    print(f"Finished downloading {destination}")
+
+def get_confirm_token(response):
+    for key, value in response.cookies.items():
+        if key.startswith('download_warning'):
+            return value
+    return None
+
+def save_response_content(response, destination):
+    CHUNK_SIZE = 32768
+    with open(destination, "wb") as f:
+        for chunk in response.iter_content(CHUNK_SIZE):
+            if chunk:  # filter out keep-alive new chunks
+                f.write(chunk)
+
+if __name__ == "__main__":
+    os.makedirs("data", exist_ok=True)
+    
+    # 1. Historical Trader Data
+    trader_data_id = "1IAfLZwu6rJzyWKgBToqwSmmVYU6VbjVs"
+    trader_dest = "data/historical_trader_data.csv"
+    
+    # 2. Fear Greed Index
+    fear_greed_id = "1PgQC0tO8XN-wqkNyghWc_-mnrYv_nhSf"
+    fear_greed_dest = "data/fear_greed_index.csv"
+    
+    download_file_from_google_drive(trader_data_id, trader_dest)
+    download_file_from_google_drive(fear_greed_id, fear_greed_dest)
