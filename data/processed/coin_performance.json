@@ -1,0 +1,452 @@
+[
+    {
+        "coin": "BTC",
+        "regimes": {
+            "Extreme Fear": {
+                "pnl": 3056.840312999999,
+                "volume": 36751523.27,
+                "trades": 1765
+            },
+            "Fear": {
+                "pnl": 482649.644056,
+                "volume": 300912163.3,
+                "trades": 9870
+            },
+            "Neutral": {
+                "pnl": 165980.345627,
+                "volume": 98386717.32,
+                "trades": 4753
+            },
+            "Greed": {
+                "pnl": 115475.191549,
+                "volume": 164299783.9,
+                "trades": 7240
+            },
+            "Extreme Greed": {
+                "pnl": 100882.711093,
+                "volume": 43881928.84,
+                "trades": 2436
+            }
+        }
+    },
+    {
+        "coin": "HYPE",
+        "regimes": {
+            "Extreme Fear": {
+                "pnl": 482083.808909,
+                "volume": 29253178.69,
+                "trades": 10278
+            },
+            "Fear": {
+                "pnl": 840306.353176,
+                "volume": 63327528.27,
+                "trades": 27951
+            },
+            "Neutral": {
+                "pnl": 300100.241102,
+                "volume": 27570986.89,
+                "trades": 17324
+            },
+            "Greed": {
+                "pnl": 166307.640065,
+                "volume": 11751723.2,
+                "trades": 6769
+            },
+            "Extreme Greed": {
+                "pnl": 159686.556509,
+                "volume": 10086789.0,
+                "trades": 5683
+            }
+        }
+    },
+    {
+        "coin": "SOL",
+        "regimes": {
+            "Extreme Fear": {
+                "pnl": 105179.504312,
+                "volume": 26241359.78,
+                "trades": 1878
+            },
+            "Fear": {
+                "pnl": 741594.285928,
+                "volume": 51824505.65,
+                "trades": 3914
+            },
+            "Neutral": {
+                "pnl": 303376.19465,
+                "volume": 16118744.79,
+                "trades": 1400
+            },
+            "Greed": {
+                "pnl": 451690.01397699997,
+                "volume": 22849528.78,
+                "trades": 1586
+            },
+            "Extreme Greed": {
+                "pnl": 37715.928639,
+                "volume": 8040613.06,
+                "trades": 1913
+            }
+        }
+    },
+    {
+        "coin": "ETH",
+        "regimes": {
+            "Extreme Fear": {
+                "pnl": 274320.23069,
+                "volume": 7720053.08,
+                "trades": 1393
+            },
+            "Fear": {
+                "pnl": 675064.576785,
+                "volume": 39635351.1,
+                "trades": 2850
+            },
+            "Neutral": {
+                "pnl": 61574.088597999995,
+                "volume": 17590391.62,
+                "trades": 1317
+            },
+            "Greed": {
+                "pnl": 351036.01291399996,
+                "volume": 37325288.1,
+                "trades": 3574
+            },
+            "Extreme Greed": {
+                "pnl": -42016.070134999994,
+                "volume": 16009910.17,
+                "trades": 2024
+            }
+        }
+    },
+    {
+        "coin": "@107",
+        "regimes": {
+            "Extreme Fear": {
+                "pnl": -136085.3683,
+                "volume": 2484219.74,
+                "trades": 1519
+            },
+            "Fear": {
+                "pnl": -12514.843273999999,
+                "volume": 8182406.93,
+                "trades": 5462
+            },
+            "Neutral": {
+                "pnl": 219551.950858,
+                "volume": 7717676.43,
+                "trades": 4210
+            },
+            "Greed": {
+                "pnl": 724342.30586,
+                "volume": 16923981.98,
+                "trades": 8398
+            },
+            "Extreme Greed": {
+                "pnl": 1988618.873872,
+                "volume": 20452573.55,
+                "trades": 10403
+            }
+        }
+    },
+    {
+        "coin": "FARTCOIN",
+        "regimes": {
+            "Extreme Fear": {
+                "pnl": -138014.106207,
+                "volume": 978107.59,
+                "trades": 565
+            },
+            "Fear": {
+                "pnl": -10811.779569,
+                "volume": 1156506.36,
+                "trades": 951
+            },
+            "Neutral": {
+                "pnl": -1621.812307,
+                "volume": 505681.33,
+                "trades": 530
+            },
+            "Greed": {
+                "pnl": 41367.714132,
+                "volume": 5199391.57,
+                "trades": 2210
+            },
+            "Extreme Greed": {
+                "pnl": 8392.770766,
+                "volume": 471703.55,
+                "trades": 394
+            }
+        }
+    },
+    {
+        "coin": "SUI",
+        "regimes": {
+            "Extreme Fear": {
+                "pnl": 44788.991651,
+                "volume": 1318482.11,
+                "trades": 249
+            },
+            "Fear": {
+                "pnl": 26130.152572,
+                "volume": 1341882.96,
+                "trades": 318
+            },
+            "Neutral": {
+                "pnl": 3459.360278,
+                "volume": 158251.98,
+                "trades": 93
+            },
+            "Greed": {
+                "pnl": 101637.557765,
+                "volume": 4158513.0,
+                "trades": 880
+            },
+            "Extreme Greed": {
+                "pnl": 23252.772656,
+                "volume": 804037.54,
+                "trades": 439
+            }
+        }
+    },
+    {
+        "coin": "TRUMP",
+        "regimes": {
+            "Extreme Fear": {
+                "pnl": 31638.043139999998,
+                "volume": 879662.82,
+                "trades": 181
+            },
+            "Fear": {
+                "pnl": 18920.459616,
+                "volume": 1499406.49,
+                "trades": 442
+            },
+            "Neutral": {
+                "pnl": 20121.153242,
+                "volume": 1363596.76,
+                "trades": 337
+            },
+            "Greed": {
+                "pnl": -432914.836315,
+                "volume": 1730002.47,
+                "trades": 510
+            },
+            "Extreme Greed": {
+                "pnl": -2589.7278620000006,
+                "volume": 1876678.4000000001,
+                "trades": 450
+            }
+        }
+    },
+    {
+        "coin": "MELANIA",
+        "regimes": {
+            "Extreme Fear": {
+                "pnl": 97379.167198,
+                "volume": 862551.92,
+                "trades": 446
+            },
+            "Fear": {
+                "pnl": 196849.124287,
+                "volume": 3477530.64,
+                "trades": 1985
+            },
+            "Neutral": {
+                "pnl": 41298.450046,
+                "volume": 777533.75,
+                "trades": 500
+            },
+            "Greed": {
+                "pnl": 73550.500324,
+                "volume": 1468082.55,
+                "trades": 1231
+            },
+            "Extreme Greed": {
+                "pnl": -18726.171999,
+                "volume": 455011.58999999997,
+                "trades": 266
+            }
+        }
+    },
+    {
+        "coin": "XRP",
+        "regimes": {
+            "Extreme Fear": {
+                "pnl": -11974.341082000003,
+                "volume": 3818933.1,
+                "trades": 812
+            },
+            "Fear": {
+                "pnl": 14977.157366,
+                "volume": 1016981.93,
+                "trades": 268
+            },
+            "Neutral": {
+                "pnl": 37.59189,
+                "volume": 1260.4,
+                "trades": 4
+            },
+            "Greed": {
+                "pnl": 768.393924,
+                "volume": 184810.13,
+                "trades": 168
+            },
+            "Extreme Greed": {
+                "pnl": -51.90063300000001,
+                "volume": 321224.97000000003,
+                "trades": 522
+            }
+        }
+    },
+    {
+        "coin": "PAXG",
+        "regimes": {
+            "Extreme Fear": {
+                "pnl": 588.9560720000001,
+                "volume": 1285122.33,
+                "trades": 510
+            },
+            "Fear": {
+                "pnl": -240.48984000000002,
+                "volume": 971178.65,
+                "trades": 522
+            },
+            "Neutral": {
+                "pnl": -19037.340561,
+                "volume": 791035.41,
+                "trades": 233
+            },
+            "Greed": {
+                "pnl": 0.0,
+                "volume": 0.0,
+                "trades": 0
+            },
+            "Extreme Greed": {
+                "pnl": 0.0,
+                "volume": 0.0,
+                "trades": 0
+            }
+        }
+    },
+    {
+        "coin": "kBONK",
+        "regimes": {
+            "Extreme Fear": {
+                "pnl": 0.0,
+                "volume": 0.0,
+                "trades": 0
+            },
+            "Fear": {
+                "pnl": 742.104985,
+                "volume": 88866.25,
+                "trades": 30
+            },
+            "Neutral": {
+                "pnl": 130.04645799999997,
+                "volume": 163411.74,
+                "trades": 145
+            },
+            "Greed": {
+                "pnl": -2021.400269,
+                "volume": 659324.62,
+                "trades": 742
+            },
+            "Extreme Greed": {
+                "pnl": 36700.494102,
+                "volume": 2084177.97,
+                "trades": 730
+            }
+        }
+    },
+    {
+        "coin": "WLD",
+        "regimes": {
+            "Extreme Fear": {
+                "pnl": 48.74022,
+                "volume": 6225.16,
+                "trades": 10
+            },
+            "Fear": {
+                "pnl": 1372.981827,
+                "volume": 102823.29,
+                "trades": 90
+            },
+            "Neutral": {
+                "pnl": -4049.551922,
+                "volume": 145825.49,
+                "trades": 177
+            },
+            "Greed": {
+                "pnl": 8147.2458050000005,
+                "volume": 1312544.72,
+                "trades": 1076
+            },
+            "Extreme Greed": {
+                "pnl": 16762.504226,
+                "volume": 1225422.97,
+                "trades": 630
+            }
+        }
+    },
+    {
+        "coin": "@142",
+        "regimes": {
+            "Extreme Fear": {
+                "pnl": 1257.8761650000001,
+                "volume": 116035.21,
+                "trades": 81
+            },
+            "Fear": {
+                "pnl": 461.1217320000001,
+                "volume": 1209801.1,
+                "trades": 250
+            },
+            "Neutral": {
+                "pnl": 4615.868031,
+                "volume": 473670.89,
+                "trades": 313
+            },
+            "Greed": {
+                "pnl": 1115.493744,
+                "volume": 686844.07,
+                "trades": 665
+            },
+            "Extreme Greed": {
+                "pnl": 0.0,
+                "volume": 0.0,
+                "trades": 0
+            }
+        }
+    },
+    {
+        "coin": "DOGE",
+        "regimes": {
+            "Extreme Fear": {
+                "pnl": 0.0,
+                "volume": 1111.3000000000002,
+                "trades": 2
+            },
+            "Fear": {
+                "pnl": 7907.371107,
+                "volume": 18962.49,
+                "trades": 12
+            },
+            "Neutral": {
+                "pnl": 115809.466287,
+                "volume": 298882.07,
+                "trades": 39
+            },
+            "Greed": {
+                "pnl": 3027.3036439999996,
+                "volume": 373828.2,
+                "trades": 284
+            },
+            "Extreme Greed": {
+                "pnl": 20799.015496,
+                "volume": 1759319.4,
+                "trades": 489
+            }
+        }
+    }
+]

@@ -1,0 +1,1282 @@
+[
+    {
+        "account": "0xae5eacaf9c6b9111fd53034a602c192a04e082ed",
+        "group": "Average Trader",
+        "total_pnl": 67845.619531,
+        "total_trades": 563,
+        "total_volume": 1677425.7199999997,
+        "win_rate": 1.0,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 622.41079,
+                "total_trades": 80,
+                "total_volume": 316665.65,
+                "win_rate": 1.0
+            },
+            "Fear": {
+                "total_pnl": 8129.3406589999995,
+                "total_trades": 123,
+                "total_volume": 293743.3,
+                "win_rate": 1.0
+            },
+            "Neutral": {
+                "total_pnl": 0,
+                "total_trades": 0,
+                "total_volume": 0,
+                "win_rate": 0.0
+            },
+            "Greed": {
+                "total_pnl": 38168.35486,
+                "total_trades": 170,
+                "total_volume": 423422.33,
+                "win_rate": 1.0
+            },
+            "Extreme Greed": {
+                "total_pnl": 20925.513222,
+                "total_trades": 190,
+                "total_volume": 643594.44,
+                "win_rate": 1.0
+            }
+        }
+    },
+    {
+        "account": "0x72c6a4624e1dffa724e6d00d64ceae698af892a0",
+        "group": "Average Trader",
+        "total_pnl": 360539.51002900006,
+        "total_trades": 1424,
+        "total_volume": 2962475.47,
+        "win_rate": 0.7741935483870968,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 198900.56161000003,
+                "total_trades": 221,
+                "total_volume": 577683.5599999999,
+                "win_rate": 0.49732620320855614
+            },
+            "Fear": {
+                "total_pnl": 144514.3446,
+                "total_trades": 431,
+                "total_volume": 631747.95,
+                "win_rate": 0.9114754098360656
+            },
+            "Neutral": {
+                "total_pnl": -4526.698469,
+                "total_trades": 57,
+                "total_volume": 141251.22,
+                "win_rate": 0.0
+            },
+            "Greed": {
+                "total_pnl": 21077.716999999997,
+                "total_trades": 488,
+                "total_volume": 1023144.6299999999,
+                "win_rate": 1.0
+            },
+            "Extreme Greed": {
+                "total_pnl": 573.585288,
+                "total_trades": 227,
+                "total_volume": 588648.11,
+                "win_rate": 1.0
+            }
+        }
+    },
+    {
+        "account": "0x513b8629fe877bb581bf244e326a047b249c4ff1",
+        "group": "Top Trader (Smart)",
+        "total_pnl": 840422.555216,
+        "total_trades": 12236,
+        "total_volume": 420876556.36,
+        "win_rate": 0.8954761036118205,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": -71121.820704,
+                "total_trades": 346,
+                "total_volume": 3336829.2199999997,
+                "win_rate": 0.6687898089171974
+            },
+            "Fear": {
+                "total_pnl": 367166.21692399995,
+                "total_trades": 5981,
+                "total_volume": 225087033.35999998,
+                "win_rate": 0.860248447204969
+            },
+            "Neutral": {
+                "total_pnl": 381330.49405000004,
+                "total_trades": 2517,
+                "total_volume": 69726062.55,
+                "win_rate": 0.9667359667359667
+            },
+            "Greed": {
+                "total_pnl": 163047.664946,
+                "total_trades": 3169,
+                "total_volume": 121999299.13999999,
+                "win_rate": 0.9134762633996937
+            },
+            "Extreme Greed": {
+                "total_pnl": 0.0,
+                "total_trades": 223,
+                "total_volume": 727332.0899999999,
+                "win_rate": 0.0
+            }
+        }
+    },
+    {
+        "account": "0x083384f897ee0f19899168e3b1bec365f52a9012",
+        "group": "Top Trader (Smart)",
+        "total_pnl": 1600229.819979,
+        "total_trades": 3818,
+        "total_volume": 61697263.970000006,
+        "win_rate": 0.7927251732101617,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 124769.22144099999,
+                "total_trades": 100,
+                "total_volume": 1507100.8600000003,
+                "win_rate": 1.0
+            },
+            "Fear": {
+                "total_pnl": 1113373.547515,
+                "total_trades": 1778,
+                "total_volume": 30262439.89,
+                "win_rate": 0.89058039961941
+            },
+            "Neutral": {
+                "total_pnl": 125650.11674000001,
+                "total_trades": 421,
+                "total_volume": 9824876.71,
+                "win_rate": 1.0
+            },
+            "Greed": {
+                "total_pnl": 276719.270187,
+                "total_trades": 574,
+                "total_volume": 8686990.84,
+                "win_rate": 0.6013071895424836
+            },
+            "Extreme Greed": {
+                "total_pnl": -40282.33590399999,
+                "total_trades": 945,
+                "total_volume": 11415855.67,
+                "win_rate": 0.25609756097560976
+            }
+        }
+    },
+    {
+        "account": "0x430f09841d65beb3f27765503d0f850b8bce7713",
+        "group": "Top Trader (Smart)",
+        "total_pnl": 416541.872341,
+        "total_trades": 1237,
+        "total_volume": 2966109.2199999997,
+        "win_rate": 1.0,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 0.0,
+                "total_trades": 79,
+                "total_volume": 440050.95,
+                "win_rate": 0.0
+            },
+            "Fear": {
+                "total_pnl": 5615.052102,
+                "total_trades": 237,
+                "total_volume": 601013.3300000001,
+                "win_rate": 1.0
+            },
+            "Neutral": {
+                "total_pnl": 58961.37973,
+                "total_trades": 134,
+                "total_volume": 625897.45,
+                "win_rate": 1.0
+            },
+            "Greed": {
+                "total_pnl": 227680.491734,
+                "total_trades": 772,
+                "total_volume": 1174862.15,
+                "win_rate": 1.0
+            },
+            "Extreme Greed": {
+                "total_pnl": 124284.948775,
+                "total_trades": 15,
+                "total_volume": 124285.34,
+                "win_rate": 1.0
+            }
+        }
+    },
+    {
+        "account": "0x8381e6d82f1affd39a336e143e081ef7620a3b7f",
+        "group": "Average Trader",
+        "total_pnl": 65513.65790600001,
+        "total_trades": 1911,
+        "total_volume": 11999173.370000001,
+        "win_rate": 0.8837535014005602,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": -4825.496358,
+                "total_trades": 49,
+                "total_volume": 289506.08,
+                "win_rate": 0.4
+            },
+            "Fear": {
+                "total_pnl": 258.41533,
+                "total_trades": 55,
+                "total_volume": 100479.48000000003,
+                "win_rate": 1.0
+            },
+            "Neutral": {
+                "total_pnl": 12960.109958,
+                "total_trades": 1430,
+                "total_volume": 4130620.47,
+                "win_rate": 0.8822393822393823
+            },
+            "Greed": {
+                "total_pnl": 57108.91130000001,
+                "total_trades": 297,
+                "total_volume": 7343356.08,
+                "win_rate": 0.9862068965517241
+            },
+            "Extreme Greed": {
+                "total_pnl": 11.717676000000012,
+                "total_trades": 80,
+                "total_volume": 135211.26,
+                "win_rate": 0.2857142857142857
+            }
+        }
+    },
+    {
+        "account": "0x4f93fead39b70a1824f981a54d4e55b278e9f760",
+        "group": "Average Trader",
+        "total_pnl": 308975.869716,
+        "total_trades": 7584,
+        "total_volume": 129672529.28,
+        "win_rate": 0.9267548321464903,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 74346.546606,
+                "total_trades": 371,
+                "total_volume": 9319233.83,
+                "win_rate": 1.0
+            },
+            "Fear": {
+                "total_pnl": -19126.158063999996,
+                "total_trades": 1156,
+                "total_volume": 17929601.08,
+                "win_rate": 0.8616352201257862
+            },
+            "Neutral": {
+                "total_pnl": 45514.323221,
+                "total_trades": 1277,
+                "total_volume": 21862924.689999998,
+                "win_rate": 0.9494773519163763
+            },
+            "Greed": {
+                "total_pnl": 79023.47149299999,
+                "total_trades": 2334,
+                "total_volume": 34783947.19,
+                "win_rate": 0.944640753828033
+            },
+            "Extreme Greed": {
+                "total_pnl": 129217.68646,
+                "total_trades": 2446,
+                "total_volume": 45776822.49,
+                "win_rate": 0.9168539325842696
+            }
+        }
+    },
+    {
+        "account": "0x75f7eeb85dc639d5e99c78f95393aa9a5f1170d4",
+        "group": "Average Trader",
+        "total_pnl": 379095.406711,
+        "total_trades": 9893,
+        "total_volume": 25729497.24,
+        "win_rate": 0.9263279445727483,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 25672.838055,
+                "total_trades": 316,
+                "total_volume": 1079447.85,
+                "win_rate": 0.993127147766323
+            },
+            "Fear": {
+                "total_pnl": 49364.275663,
+                "total_trades": 1664,
+                "total_volume": 3316716.2299999995,
+                "win_rate": 0.8658210947930574
+            },
+            "Neutral": {
+                "total_pnl": -2605.9564709999995,
+                "total_trades": 1464,
+                "total_volume": 2645447.29,
+                "win_rate": 0.87468671679198
+            },
+            "Greed": {
+                "total_pnl": 95937.394195,
+                "total_trades": 2618,
+                "total_volume": 6523818.28,
+                "win_rate": 0.9441964285714286
+            },
+            "Extreme Greed": {
+                "total_pnl": 210726.85526900002,
+                "total_trades": 3831,
+                "total_volume": 12164067.59,
+                "win_rate": 0.953407105416424
+            }
+        }
+    },
+    {
+        "account": "0x420ab45e0bd8863569a5efbb9c05d91f40624641",
+        "group": "Average Trader",
+        "total_pnl": 199505.59273200002,
+        "total_trades": 383,
+        "total_volume": 1987527.61,
+        "win_rate": 1.0,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 9461.082288,
+                "total_trades": 61,
+                "total_volume": 149251.28999999998,
+                "win_rate": 1.0
+            },
+            "Fear": {
+                "total_pnl": 99648.278349,
+                "total_trades": 98,
+                "total_volume": 617413.63,
+                "win_rate": 1.0
+            },
+            "Neutral": {
+                "total_pnl": 74293.663505,
+                "total_trades": 48,
+                "total_volume": 202833.43,
+                "win_rate": 1.0
+            },
+            "Greed": {
+                "total_pnl": 12082.95,
+                "total_trades": 68,
+                "total_volume": 670213.1399999999,
+                "win_rate": 1.0
+            },
+            "Extreme Greed": {
+                "total_pnl": 4019.61859,
+                "total_trades": 108,
+                "total_volume": 347816.12000000005,
+                "win_rate": 1.0
+            }
+        }
+    },
+    {
+        "account": "0xb1231a4a2dd02f2276fa3c5e2a2f3436e6bfed23",
+        "group": "Top Trader (Smart)",
+        "total_pnl": 2143382.597689,
+        "total_trades": 14733,
+        "total_volume": 56543565.230000004,
+        "win_rate": 0.7910495301799649,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 9544.906133999999,
+                "total_trades": 739,
+                "total_volume": 1240856.4100000001,
+                "win_rate": 0.5778894472361809
+            },
+            "Fear": {
+                "total_pnl": 93165.161357,
+                "total_trades": 3005,
+                "total_volume": 4792042.529999999,
+                "win_rate": 0.993933265925177
+            },
+            "Neutral": {
+                "total_pnl": 401309.434693,
+                "total_trades": 3457,
+                "total_volume": 9064146.190000001,
+                "win_rate": 0.8514657980456026
+            },
+            "Greed": {
+                "total_pnl": 534058.2363300001,
+                "total_trades": 5889,
+                "total_volume": 36284991.08,
+                "win_rate": 0.6530032467532467
+            },
+            "Extreme Greed": {
+                "total_pnl": 1105304.859175,
+                "total_trades": 1643,
+                "total_volume": 5161529.02,
+                "win_rate": 0.9384098544232923
+            }
+        }
+    },
+    {
+        "account": "0x23e7a7f8d14b550961925fbfdaa92f5d195ba5bd",
+        "group": "Average Trader",
+        "total_pnl": 47885.32051399999,
+        "total_trades": 7280,
+        "total_volume": 12035487.66,
+        "win_rate": 0.7736437830052808,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": -4235.153050999999,
+                "total_trades": 170,
+                "total_volume": 366532.65,
+                "win_rate": 0.8225806451612904
+            },
+            "Fear": {
+                "total_pnl": -1658.736801,
+                "total_trades": 2622,
+                "total_volume": 2573742.54,
+                "win_rate": 0.7977099236641222
+            },
+            "Neutral": {
+                "total_pnl": -11933.080124999999,
+                "total_trades": 720,
+                "total_volume": 1084672.1199999999,
+                "win_rate": 0.6598984771573604
+            },
+            "Greed": {
+                "total_pnl": 30053.395556,
+                "total_trades": 2943,
+                "total_volume": 6487032.05,
+                "win_rate": 0.7111913357400722
+            },
+            "Extreme Greed": {
+                "total_pnl": 35658.894935,
+                "total_trades": 825,
+                "total_volume": 1523508.3,
+                "win_rate": 1.0
+            }
+        }
+    },
+    {
+        "account": "0x6d6a4b953f202f8df5bed40692e7fd865318264a",
+        "group": "Average Trader",
+        "total_pnl": 108731.216772,
+        "total_trades": 975,
+        "total_volume": 728057.51,
+        "win_rate": 0.9882629107981221,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 2037.258612,
+                "total_trades": 143,
+                "total_volume": 146503.36,
+                "win_rate": 0.9565217391304348
+            },
+            "Fear": {
+                "total_pnl": 2040.359057,
+                "total_trades": 359,
+                "total_volume": 305149.82999999996,
+                "win_rate": 0.9634146341463414
+            },
+            "Neutral": {
+                "total_pnl": 1258.120923,
+                "total_trades": 61,
+                "total_volume": 37444.55,
+                "win_rate": 1.0
+            },
+            "Greed": {
+                "total_pnl": 30203.401038000004,
+                "total_trades": 241,
+                "total_volume": 132946.9,
+                "win_rate": 1.0
+            },
+            "Extreme Greed": {
+                "total_pnl": 73192.07714200001,
+                "total_trades": 171,
+                "total_volume": 106012.87,
+                "win_rate": 1.0
+            }
+        }
+    },
+    {
+        "account": "0xbaaaf6571ab7d571043ff1e313a9609a10637864",
+        "group": "Top Trader (Smart)",
+        "total_pnl": 940163.8062199999,
+        "total_trades": 21192,
+        "total_volume": 68036340.24000001,
+        "win_rate": 0.9911973592077623,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 261917.97779200002,
+                "total_trades": 4480,
+                "total_volume": 19924907.689999998,
+                "win_rate": 1.0
+            },
+            "Fear": {
+                "total_pnl": 620872.375844,
+                "total_trades": 12437,
+                "total_volume": 40734967.95,
+                "win_rate": 0.9863122712080217
+            },
+            "Neutral": {
+                "total_pnl": 57368.780126000005,
+                "total_trades": 4270,
+                "total_volume": 7376108.43,
+                "win_rate": 1.0
+            },
+            "Greed": {
+                "total_pnl": 4.672458,
+                "total_trades": 5,
+                "total_volume": 356.16999999999996,
+                "win_rate": 0.3333333333333333
+            },
+            "Extreme Greed": {
+                "total_pnl": 0,
+                "total_trades": 0,
+                "total_volume": 0,
+                "win_rate": 0.0
+            }
+        }
+    },
+    {
+        "account": "0xaf40fdc468c30116bd3307bcbf4a451a7ebf1deb",
+        "group": "Bottom Trader (Herd)",
+        "total_pnl": 21758.831753000002,
+        "total_trades": 534,
+        "total_volume": 4448323.26,
+        "win_rate": 0.7478260869565218,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 0.0,
+                "total_trades": 17,
+                "total_volume": 38053.979999999996,
+                "win_rate": 0.0
+            },
+            "Fear": {
+                "total_pnl": 14542.702934,
+                "total_trades": 455,
+                "total_volume": 3438057.09,
+                "win_rate": 0.7198067632850241
+            },
+            "Neutral": {
+                "total_pnl": 7157.6835790000005,
+                "total_trades": 52,
+                "total_volume": 954481.99,
+                "win_rate": 1.0
+            },
+            "Greed": {
+                "total_pnl": 43.2005,
+                "total_trades": 5,
+                "total_volume": 9082.85,
+                "win_rate": 1.0
+            },
+            "Extreme Greed": {
+                "total_pnl": 15.24474,
+                "total_trades": 5,
+                "total_volume": 8647.35,
+                "win_rate": 1.0
+            }
+        }
+    },
+    {
+        "account": "0x3998f134d6aaa2b6a5f723806d00fd2bbbbce891",
+        "group": "Bottom Trader (Herd)",
+        "total_pnl": -31203.599986000005,
+        "total_trades": 815,
+        "total_volume": 1409902.0,
+        "win_rate": 0.6508771929824562,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": -56967.825773000004,
+                "total_trades": 263,
+                "total_volume": 426110.78,
+                "win_rate": 0.15508021390374332
+            },
+            "Fear": {
+                "total_pnl": -467.05889599999955,
+                "total_trades": 256,
+                "total_volume": 338174.44999999995,
+                "win_rate": 0.9015544041450777
+            },
+            "Neutral": {
+                "total_pnl": -1228.907104,
+                "total_trades": 33,
+                "total_volume": 39859.44000000001,
+                "win_rate": 0.6451612903225806
+            },
+            "Greed": {
+                "total_pnl": -3531.989984,
+                "total_trades": 102,
+                "total_volume": 156310.59,
+                "win_rate": 0.9135802469135802
+            },
+            "Extreme Greed": {
+                "total_pnl": 30992.181771000003,
+                "total_trades": 161,
+                "total_volume": 449446.74000000005,
+                "win_rate": 0.9487179487179487
+            }
+        }
+    },
+    {
+        "account": "0xa0feb3725a9335f49874d7cd8eaad6be45b27416",
+        "group": "Average Trader",
+        "total_pnl": 106302.875256,
+        "total_trades": 15605,
+        "total_volume": 19868207.979999997,
+        "win_rate": 0.9703290775040461,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 1011.258943,
+                "total_trades": 270,
+                "total_volume": 162539.16999999998,
+                "win_rate": 0.9838709677419355
+            },
+            "Fear": {
+                "total_pnl": 12934.469345000001,
+                "total_trades": 2324,
+                "total_volume": 2722493.0,
+                "win_rate": 0.9959623149394348
+            },
+            "Neutral": {
+                "total_pnl": 9467.021637000002,
+                "total_trades": 5399,
+                "total_volume": 6313359.24,
+                "win_rate": 0.9446878422782037
+            },
+            "Greed": {
+                "total_pnl": 35098.877549,
+                "total_trades": 4115,
+                "total_volume": 4833683.86,
+                "win_rate": 0.9921428571428571
+            },
+            "Extreme Greed": {
+                "total_pnl": 47791.24778199999,
+                "total_trades": 3497,
+                "total_volume": 5836132.71,
+                "win_rate": 0.9679738562091503
+            }
+        }
+    },
+    {
+        "account": "0x8477e447846c758f5a675856001ea72298fd9cb5",
+        "group": "Bottom Trader (Herd)",
+        "total_pnl": 43917.008976000005,
+        "total_trades": 14998,
+        "total_volume": 12304786.84,
+        "win_rate": 0.5990242415002287,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 1774.309786,
+                "total_trades": 539,
+                "total_volume": 738773.05,
+                "win_rate": 0.8083832335329342
+            },
+            "Fear": {
+                "total_pnl": 9299.484548,
+                "total_trades": 1474,
+                "total_volume": 1182485.92,
+                "win_rate": 0.8253424657534246
+            },
+            "Neutral": {
+                "total_pnl": 808.3427169999986,
+                "total_trades": 2195,
+                "total_volume": 2053464.9300000002,
+                "win_rate": 0.6549893842887473
+            },
+            "Greed": {
+                "total_pnl": -24036.539128,
+                "total_trades": 6804,
+                "total_volume": 4577661.859999999,
+                "win_rate": 0.4025549613784908
+            },
+            "Extreme Greed": {
+                "total_pnl": 56071.411053,
+                "total_trades": 3986,
+                "total_volume": 3752401.08,
+                "win_rate": 0.8933333333333333
+            }
+        }
+    },
+    {
+        "account": "0x8170715b3b381dffb7062c0298972d4727a0a63b",
+        "group": "Bottom Trader (Herd)",
+        "total_pnl": -167621.12478099996,
+        "total_trades": 4601,
+        "total_volume": 10143758.129999999,
+        "win_rate": 0.7522426313541222,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 12713.493131,
+                "total_trades": 159,
+                "total_volume": 816051.26,
+                "win_rate": 0.8
+            },
+            "Fear": {
+                "total_pnl": 151292.73285899998,
+                "total_trades": 1745,
+                "total_volume": 4170375.08,
+                "win_rate": 0.8533772652388797
+            },
+            "Neutral": {
+                "total_pnl": 47610.460743999996,
+                "total_trades": 946,
+                "total_volume": 2042756.6,
+                "win_rate": 0.8192090395480226
+            },
+            "Greed": {
+                "total_pnl": -360101.898234,
+                "total_trades": 1653,
+                "total_volume": 2908242.6799999997,
+                "win_rate": 0.7007751937984497
+            },
+            "Extreme Greed": {
+                "total_pnl": -19135.913281,
+                "total_trades": 98,
+                "total_volume": 206332.51,
+                "win_rate": 0.14285714285714285
+            }
+        }
+    },
+    {
+        "account": "0x47add9a56df66b524d5e2c1993a43cde53b6ed85",
+        "group": "Average Trader",
+        "total_pnl": 103343.716161,
+        "total_trades": 8519,
+        "total_volume": 4408828.9,
+        "win_rate": 0.822003822003822,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": -14527.442518000003,
+                "total_trades": 391,
+                "total_volume": 224065.45999999996,
+                "win_rate": 0.5392670157068062
+            },
+            "Fear": {
+                "total_pnl": 9999.484228,
+                "total_trades": 924,
+                "total_volume": 498888.4,
+                "win_rate": 0.8111888111888111
+            },
+            "Neutral": {
+                "total_pnl": 4029.241688,
+                "total_trades": 656,
+                "total_volume": 311075.04000000004,
+                "win_rate": 0.8347826086956521
+            },
+            "Greed": {
+                "total_pnl": 36566.483324,
+                "total_trades": 3398,
+                "total_volume": 1667155.83,
+                "win_rate": 0.834733893557423
+            },
+            "Extreme Greed": {
+                "total_pnl": 67275.949439,
+                "total_trades": 3150,
+                "total_volume": 1707644.17,
+                "win_rate": 0.8503937007874016
+            }
+        }
+    },
+    {
+        "account": "0x3f9a0aadc7f04a7c9d75dc1b5a6ddd6e36486cf6",
+        "group": "Average Trader",
+        "total_pnl": 53496.247243000005,
+        "total_trades": 332,
+        "total_volume": 1143896.46,
+        "win_rate": 1.0,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 110.55336399999999,
+                "total_trades": 19,
+                "total_volume": 64377.46,
+                "win_rate": 1.0
+            },
+            "Fear": {
+                "total_pnl": 4256.559308999999,
+                "total_trades": 79,
+                "total_volume": 337546.24,
+                "win_rate": 1.0
+            },
+            "Neutral": {
+                "total_pnl": 8019.163096,
+                "total_trades": 2,
+                "total_volume": 63735.380000000005,
+                "win_rate": 1.0
+            },
+            "Greed": {
+                "total_pnl": 4239.816383,
+                "total_trades": 26,
+                "total_volume": 124084.74999999999,
+                "win_rate": 1.0
+            },
+            "Extreme Greed": {
+                "total_pnl": 36870.155091,
+                "total_trades": 206,
+                "total_volume": 554152.63,
+                "win_rate": 1.0
+            }
+        }
+    },
+    {
+        "account": "0x28736f43f1e871e6aa8b1148d38d4994275d72c4",
+        "group": "Average Trader",
+        "total_pnl": 132464.814554,
+        "total_trades": 13311,
+        "total_volume": 6757022.1,
+        "win_rate": 0.8620791494388659,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": -25666.012284,
+                "total_trades": 574,
+                "total_volume": 463208.61,
+                "win_rate": 0.5935251798561151
+            },
+            "Fear": {
+                "total_pnl": 13422.524859000001,
+                "total_trades": 1399,
+                "total_volume": 917809.0700000001,
+                "win_rate": 0.8945022288261516
+            },
+            "Neutral": {
+                "total_pnl": 5505.749364,
+                "total_trades": 887,
+                "total_volume": 609457.49,
+                "win_rate": 0.9366515837104072
+            },
+            "Greed": {
+                "total_pnl": 31192.591971,
+                "total_trades": 2970,
+                "total_volume": 1489279.85,
+                "win_rate": 0.925
+            },
+            "Extreme Greed": {
+                "total_pnl": 108009.960644,
+                "total_trades": 7481,
+                "total_volume": 3277267.08,
+                "win_rate": 0.8441228738258442
+            }
+        }
+    },
+    {
+        "account": "0x39cef799f8b69da1995852eea189df24eb5cae3c",
+        "group": "Bottom Trader (Herd)",
+        "total_pnl": 14456.919335999999,
+        "total_trades": 3589,
+        "total_volume": 17193375.419999998,
+        "win_rate": 0.66553480475382,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": -76179.494853,
+                "total_trades": 1668,
+                "total_volume": 6740754.4399999995,
+                "win_rate": 0.4768211920529801
+            },
+            "Fear": {
+                "total_pnl": 54685.021109,
+                "total_trades": 1471,
+                "total_volume": 6207226.959999999,
+                "win_rate": 0.9404761904761905
+            },
+            "Neutral": {
+                "total_pnl": 10953.24796,
+                "total_trades": 272,
+                "total_volume": 2965311.2899999996,
+                "win_rate": 1.0
+            },
+            "Greed": {
+                "total_pnl": 10591.760255,
+                "total_trades": 63,
+                "total_volume": 733557.1,
+                "win_rate": 0.9655172413793104
+            },
+            "Extreme Greed": {
+                "total_pnl": 14406.384864999998,
+                "total_trades": 115,
+                "total_volume": 546525.6299999999,
+                "win_rate": 0.890625
+            }
+        }
+    },
+    {
+        "account": "0x7f4f299f74eec87806a830e3caa9afa5f2b9db8f",
+        "group": "Bottom Trader (Herd)",
+        "total_pnl": 14900.443047,
+        "total_trades": 1559,
+        "total_volume": 5844484.45,
+        "win_rate": 0.9450402144772118,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 3222.8221320000002,
+                "total_trades": 825,
+                "total_volume": 2847955.2800000003,
+                "win_rate": 0.9848866498740554
+            },
+            "Fear": {
+                "total_pnl": 4036.5523189999994,
+                "total_trades": 544,
+                "total_volume": 2004454.72,
+                "win_rate": 0.8885017421602788
+            },
+            "Neutral": {
+                "total_pnl": -395.0559780000001,
+                "total_trades": 104,
+                "total_volume": 643705.37,
+                "win_rate": 0.8235294117647058
+            },
+            "Greed": {
+                "total_pnl": 6775.291988,
+                "total_trades": 83,
+                "total_volume": 329588.6,
+                "win_rate": 1.0
+            },
+            "Extreme Greed": {
+                "total_pnl": 1260.832586,
+                "total_trades": 3,
+                "total_volume": 18780.48,
+                "win_rate": 1.0
+            }
+        }
+    },
+    {
+        "account": "0xa520ded057a32086c40e7dd6ed4eb8efb82c00e0",
+        "group": "Average Trader",
+        "total_pnl": 72846.484272,
+        "total_trades": 417,
+        "total_volume": 861809.3999999999,
+        "win_rate": 0.9372549019607843,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": -961.048507,
+                "total_trades": 5,
+                "total_volume": 1460.13,
+                "win_rate": 0.0
+            },
+            "Fear": {
+                "total_pnl": -16719.913714,
+                "total_trades": 44,
+                "total_volume": 313640.09,
+                "win_rate": 0.23076923076923078
+            },
+            "Neutral": {
+                "total_pnl": -53.631353999999995,
+                "total_trades": 4,
+                "total_volume": 629.0600000000001,
+                "win_rate": 0.0
+            },
+            "Greed": {
+                "total_pnl": 44169.810737,
+                "total_trades": 108,
+                "total_volume": 128086.16,
+                "win_rate": 1.0
+            },
+            "Extreme Greed": {
+                "total_pnl": 46411.26711,
+                "total_trades": 256,
+                "total_volume": 417993.96,
+                "win_rate": 1.0
+            }
+        }
+    },
+    {
+        "account": "0xb899e522b5715391ae1d4f137653e7906c5e2115",
+        "group": "Bottom Trader (Herd)",
+        "total_pnl": 22488.500821,
+        "total_trades": 4838,
+        "total_volume": 108877041.10000001,
+        "win_rate": 0.8034835289663006,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": -33221.806818000005,
+                "total_trades": 1577,
+                "total_volume": 32610576.830000002,
+                "win_rate": 0.6385542168674698
+            },
+            "Fear": {
+                "total_pnl": 51692.358711,
+                "total_trades": 2947,
+                "total_volume": 68691467.31,
+                "win_rate": 0.91661594643944
+            },
+            "Neutral": {
+                "total_pnl": 4017.9489279999993,
+                "total_trades": 314,
+                "total_volume": 7574996.959999999,
+                "win_rate": 0.5119047619047619
+            },
+            "Greed": {
+                "total_pnl": 0,
+                "total_trades": 0,
+                "total_volume": 0,
+                "win_rate": 0.0
+            },
+            "Extreme Greed": {
+                "total_pnl": 0,
+                "total_trades": 0,
+                "total_volume": 0,
+                "win_rate": 0.0
+            }
+        }
+    },
+    {
+        "account": "0x2c229d22b100a7beb69122eed721cee9b24011dd",
+        "group": "Average Trader",
+        "total_pnl": 168658.00499400002,
+        "total_trades": 3239,
+        "total_volume": 10166880.2,
+        "win_rate": 0.8174757281553398,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 11415.247787,
+                "total_trades": 112,
+                "total_volume": 277460.03,
+                "win_rate": 1.0
+            },
+            "Fear": {
+                "total_pnl": 3979.190771999999,
+                "total_trades": 381,
+                "total_volume": 584523.8600000001,
+                "win_rate": 0.6179775280898876
+            },
+            "Neutral": {
+                "total_pnl": 42292.843076000005,
+                "total_trades": 1015,
+                "total_volume": 3242893.15,
+                "win_rate": 0.8613569321533924
+            },
+            "Greed": {
+                "total_pnl": 20075.672949,
+                "total_trades": 253,
+                "total_volume": 1022433.7599999999,
+                "win_rate": 0.8203592814371258
+            },
+            "Extreme Greed": {
+                "total_pnl": 90895.05041,
+                "total_trades": 1478,
+                "total_volume": 5039569.399999999,
+                "win_rate": 0.8277841561423651
+            }
+        }
+    },
+    {
+        "account": "0xbee1707d6b44d4d52bfe19e41f8a828645437aab",
+        "group": "Top Trader (Smart)",
+        "total_pnl": 836080.553077,
+        "total_trades": 40184,
+        "total_volume": 74107810.44,
+        "win_rate": 0.7630703738193428,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 30774.092128,
+                "total_trades": 5079,
+                "total_volume": 7342854.15,
+                "win_rate": 0.7293259207783183
+            },
+            "Fear": {
+                "total_pnl": 55978.79696000001,
+                "total_trades": 12901,
+                "total_volume": 19395677.62,
+                "win_rate": 0.7546993941276993
+            },
+            "Neutral": {
+                "total_pnl": 27116.682664,
+                "total_trades": 8143,
+                "total_volume": 13239784.34,
+                "win_rate": 0.6598322460391426
+            },
+            "Greed": {
+                "total_pnl": 243399.51314000002,
+                "total_trades": 7338,
+                "total_volume": 17601612.08,
+                "win_rate": 0.7707956600361664
+            },
+            "Extreme Greed": {
+                "total_pnl": 478811.46818500006,
+                "total_trades": 6723,
+                "total_volume": 16527882.25,
+                "win_rate": 0.8869469026548673
+            }
+        }
+    },
+    {
+        "account": "0x4acb90e786d897ecffb614dc822eb231b4ffb9f4",
+        "group": "Top Trader (Smart)",
+        "total_pnl": 677747.0506429999,
+        "total_trades": 4356,
+        "total_volume": 39572949.25,
+        "win_rate": 0.948499776085983,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 166696.399486,
+                "total_trades": 986,
+                "total_volume": 10441684.57,
+                "win_rate": 0.9807073954983923
+            },
+            "Fear": {
+                "total_pnl": 296781.72285799996,
+                "total_trades": 1396,
+                "total_volume": 18227807.740000002,
+                "win_rate": 0.9532554257095158
+            },
+            "Neutral": {
+                "total_pnl": 97380.090931,
+                "total_trades": 672,
+                "total_volume": 3667355.44,
+                "win_rate": 1.0
+            },
+            "Greed": {
+                "total_pnl": 96392.78318600002,
+                "total_trades": 1135,
+                "total_volume": 6357516.120000001,
+                "win_rate": 0.9375866851595007
+            },
+            "Extreme Greed": {
+                "total_pnl": 20496.054182,
+                "total_trades": 167,
+                "total_volume": 878585.3799999999,
+                "win_rate": 0.625
+            }
+        }
+    },
+    {
+        "account": "0x92f17e8d81a944691c10e753af1b1baae1a2cd0d",
+        "group": "Average Trader",
+        "total_pnl": 126578.942134,
+        "total_trades": 3052,
+        "total_volume": 10992355.74,
+        "win_rate": 0.976457399103139,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 3425.9609499999997,
+                "total_trades": 68,
+                "total_volume": 653351.5000000001,
+                "win_rate": 1.0
+            },
+            "Fear": {
+                "total_pnl": -621.54506,
+                "total_trades": 191,
+                "total_volume": 1513049.15,
+                "win_rate": 0.0
+            },
+            "Neutral": {
+                "total_pnl": 0.0,
+                "total_trades": 45,
+                "total_volume": 426667.97,
+                "win_rate": 0.0
+            },
+            "Greed": {
+                "total_pnl": 60254.251561,
+                "total_trades": 1199,
+                "total_volume": 4734259.0,
+                "win_rate": 0.9665871121718377
+            },
+            "Extreme Greed": {
+                "total_pnl": 63520.27468300001,
+                "total_trades": 1549,
+                "total_volume": 3665028.12,
+                "win_rate": 1.0
+            }
+        }
+    },
+    {
+        "account": "0xbd5fead7180a9c139fa51a103cb6a2ce86ddb5c3",
+        "group": "Average Trader",
+        "total_pnl": 220519.06185300002,
+        "total_trades": 2641,
+        "total_volume": 20737391.709999997,
+        "win_rate": 0.7349192863211554,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 37712.523409,
+                "total_trades": 387,
+                "total_volume": 3876163.91,
+                "win_rate": 0.5672514619883041
+            },
+            "Fear": {
+                "total_pnl": 236797.72773699998,
+                "total_trades": 1181,
+                "total_volume": 10712789.219999999,
+                "win_rate": 0.8414285714285714
+            },
+            "Neutral": {
+                "total_pnl": -90302.55371799998,
+                "total_trades": 413,
+                "total_volume": 4416024.05,
+                "win_rate": 0.4563758389261745
+            },
+            "Greed": {
+                "total_pnl": 30258.203855,
+                "total_trades": 350,
+                "total_volume": 839231.03,
+                "win_rate": 0.85
+            },
+            "Extreme Greed": {
+                "total_pnl": 6053.160570000001,
+                "total_trades": 310,
+                "total_volume": 893183.5,
+                "win_rate": 0.45614035087719296
+            }
+        }
+    },
+    {
+        "account": "0x271b280974205ca63b716753467d5a371de622ab",
+        "group": "Bottom Trader (Herd)",
+        "total_pnl": -70436.191318,
+        "total_trades": 3809,
+        "total_volume": 33873440.42,
+        "win_rate": 0.7156191661481021,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 16706.884912,
+                "total_trades": 797,
+                "total_volume": 4886973.24,
+                "win_rate": 0.9803921568627451
+            },
+            "Fear": {
+                "total_pnl": 30121.910490000002,
+                "total_trades": 1868,
+                "total_volume": 13491850.52,
+                "win_rate": 0.9444444444444444
+            },
+            "Neutral": {
+                "total_pnl": -19038.340561,
+                "total_trades": 599,
+                "total_volume": 4848220.23,
+                "win_rate": 0.0
+            },
+            "Greed": {
+                "total_pnl": -100019.80637400002,
+                "total_trades": 540,
+                "total_volume": 10486688.129999999,
+                "win_rate": 0.43137254901960786
+            },
+            "Extreme Greed": {
+                "total_pnl": 1793.1602149999999,
+                "total_trades": 5,
+                "total_volume": 159708.3,
+                "win_rate": 1.0
+            }
+        }
+    },
+    {
+        "account": "0x72743ae2822edd658c0c50608fd7c5c501b2afbd",
+        "group": "Top Trader (Smart)",
+        "total_pnl": 429355.56591500004,
+        "total_trades": 1590,
+        "total_volume": 11474500.920000002,
+        "win_rate": 0.746268656716418,
+        "regimes": {
+            "Extreme Fear": {
+                "total_pnl": 33979.99999999999,
+                "total_trades": 509,
+                "total_volume": 3177278.1900000004,
+                "win_rate": 1.0
+            },
+            "Fear": {
+                "total_pnl": -58219.752261,
+                "total_trades": 311,
+                "total_volume": 1330382.25,
+                "win_rate": 0.32051282051282054
+            },
+            "Neutral": {
+                "total_pnl": 0.0,
+                "total_trades": 79,
+                "total_volume": 106000.01000000002,
+                "win_rate": 0.0
+            },
+            "Greed": {
+                "total_pnl": 453595.318176,
+                "total_trades": 593,
+                "total_volume": 5049640.49,
+                "win_rate": 0.6988847583643123
+            },
+            "Extreme Greed": {
+                "total_pnl": 0.0,
+                "total_trades": 98,
+                "total_volume": 1811199.9800000002,
+                "win_rate": 0.0
+            }
+        }
+    }
+]

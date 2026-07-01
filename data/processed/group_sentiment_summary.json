@@ -1,0 +1,128 @@
+{
+    "Top Trader (Smart)": [
+        {
+            "sentiment": "Extreme Fear",
+            "total_pnl": 556560.7762770001,
+            "avg_pnl": 45.182722542377014,
+            "total_trades": 12318,
+            "volume": 47411562.04,
+            "win_rate": 0.8265147591921285
+        },
+        {
+            "sentiment": "Fear",
+            "total_pnl": 2494733.1212990005,
+            "avg_pnl": 65.57149559215162,
+            "total_trades": 38046,
+            "volume": 340431364.67,
+            "win_rate": 0.8741374551476677
+        },
+        {
+            "sentiment": "Neutral",
+            "total_pnl": 1149116.9789339998,
+            "avg_pnl": 58.35154516498247,
+            "total_trades": 19693,
+            "volume": 113630231.12000002,
+            "win_rate": 0.8281188118811881
+        },
+        {
+            "sentiment": "Greed",
+            "total_pnl": 1994897.9501570002,
+            "avg_pnl": 102.43378434695765,
+            "total_trades": 19475,
+            "volume": 197155268.07,
+            "win_rate": 0.7791903986981286
+        },
+        {
+            "sentiment": "Extreme Greed",
+            "total_pnl": 1688614.9944130003,
+            "avg_pnl": 172.06184984848178,
+            "total_trades": 9814,
+            "volume": 36646669.73,
+            "win_rate": 0.8639514731369151
+        }
+    ],
+    "Average Trader": [
+        {
+            "sentiment": "Extreme Fear",
+            "total_pnl": 314501.08969600004,
+            "avg_pnl": 97.15819885573063,
+            "total_trades": 3237,
+            "volume": 17967450.54,
+            "win_rate": 0.7496902106567535
+        },
+        {
+            "sentiment": "Fear",
+            "total_pnl": 547218.6162689999,
+            "avg_pnl": 41.993601125700245,
+            "total_trades": 13031,
+            "volume": 43369333.06999999,
+            "win_rate": 0.8553240740740741
+        },
+        {
+            "sentiment": "Neutral",
+            "total_pnl": 93918.31633100004,
+            "avg_pnl": 6.968268016842265,
+            "total_trades": 13478,
+            "volume": 45489035.150000006,
+            "win_rate": 0.8799158439877003
+        },
+        {
+            "sentiment": "Greed",
+            "total_pnl": 625511.303771,
+            "avg_pnl": 28.988381859810918,
+            "total_trades": 21578,
+            "volume": 72226094.84,
+            "win_rate": 0.8955603363974184
+        },
+        {
+            "sentiment": "Extreme Greed",
+            "total_pnl": 941153.0143109999,
+            "avg_pnl": 36.47173083941096,
+            "total_trades": 25805,
+            "volume": 82676652.74999999,
+            "win_rate": 0.905
+        }
+    ],
+    "Bottom Trader (Herd)": [
+        {
+            "sentiment": "Extreme Fear",
+            "total_pnl": -131951.61748299998,
+            "avg_pnl": -22.57512702874251,
+            "total_trades": 5845,
+            "volume": 49105248.86,
+            "win_rate": 0.6445481827275759
+        },
+        {
+            "sentiment": "Fear",
+            "total_pnl": 315203.704074,
+            "avg_pnl": 29.29402454219331,
+            "total_trades": 10760,
+            "volume": 99524092.05,
+            "win_rate": 0.8935369169629784
+        },
+        {
+            "sentiment": "Neutral",
+            "total_pnl": 49885.38028500001,
+            "avg_pnl": 11.048810694352161,
+            "total_trades": 4515,
+            "volume": 21122796.81,
+            "win_rate": 0.6170212765957447
+        },
+        {
+            "sentiment": "Greed",
+            "total_pnl": -470279.98097699997,
+            "avg_pnl": -50.84107902454054,
+            "total_trades": 9250,
+            "volume": 19201131.810000002,
+            "win_rate": 0.49609222352481436
+        },
+        {
+            "sentiment": "Extreme Greed",
+            "total_pnl": 85403.30194900002,
+            "avg_pnl": 19.529682586096506,
+            "total_trades": 4373,
+            "volume": 5141842.09,
+            "win_rate": 0.8805704099821747
+        }
+    ]
+}
